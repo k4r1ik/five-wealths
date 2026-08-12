@@ -1,0 +1,55 @@
+.matrix {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+}
+.axis {
+  position: absolute;
+  background: var(--rule);
+}
+.axisV {
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.axisH {
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+.quadrant {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  max-width: 44%;
+  line-height: 1.4;
+}
+.dot {
+  position: absolute;
+  transform: translate(-50%, 50%);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--paper);
+  padding: 2px 5px;
+  white-space: nowrap;
+  max-width: 46%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.legend {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}

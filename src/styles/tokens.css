@@ -1,0 +1,45 @@
+/* Design tokens.
+   An instrument-panel palette: a mineral paper ground with five muted channel
+   colours, one per wealth type. Financial is deliberately the quiet slate —
+   it is the enabler in this framework, not the headline. */
+
+:root {
+  /* surfaces */
+  --paper: #dee0d8;
+  --raised: #eaebe5;
+  --sunk: #d2d5cb;
+
+  /* ink */
+  --ink: #14201d;
+  --ink-2: #5a655f;
+  --rule: #bec4b8;
+
+  /* channels */
+  --time: #1f6f6a;
+  --social: #a03e4c;
+  --mental: #4b4fa0;
+  --physical: #8c6a1f;
+  --financial: #3e5266;
+
+  /* type */
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-body: 'Source Serif 4', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* space */
+  --gutter: 20px;
+  --measure: 66ch;
+  --max-w: 1080px;
+
+  /* motion */
+  --ease: cubic-bezier(0.22, 0.9, 0.25, 1);
+  --dur-slow: 900ms;
+  --dur-fast: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-slow: 0ms;
+    --dur-fast: 0ms;
+  }
+}

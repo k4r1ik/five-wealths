@@ -1,0 +1,28 @@
+.wrap {
+  flex: 1 1 130px;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: var(--ink-2);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+.steps {
+  display: flex;
+  gap: 4px;
+}
+.step {
+  flex: 1;
+  height: 26px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  transition: background var(--dur-fast) ease;
+}
+.step[data-on='true'] {
+  color: #fff;
+}
